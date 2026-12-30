@@ -25,7 +25,7 @@ Signed-off-by: baiyunquan <liaic@outlook.com>
  #include <linux/mhi.h>
  #include <linux/module.h>
  #include <linux/pci.h>
-@@ -998,7 +999,8 @@ static int mhi_pci_get_irqs(struct mhi_controller *mhi_cntrl,
+@@ -998,7 +999,8 @@ static int mhi_pci_get_irqs(struct mhi_c
  	 */
  	mhi_cntrl->nr_irqs = 1 + mhi_cntrl_config->num_events;
  
